@@ -1,0 +1,26 @@
+{
+  "arrival": "2028-02-28",
+  "departure": "2028-03-01",
+  "currency": "PLN",
+  "offers": [
+    {
+      "name": "A",
+      "basis": "stay",
+      "amount": 690,
+      "all_fees_known": true
+    },
+    {
+      "name": "B",
+      "basis": "night",
+      "amount": 310.45,
+      "all_fees_known": true,
+      "extra_for_stay": 60
+    },
+    {
+      "name": "C",
+      "basis": "stay",
+      "amount": 625,
+      "all_fees_known": false
+    }
+  ]
+}
